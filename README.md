@@ -1,5 +1,4 @@
-# INVESTMENT-INDICATORS-H-th-ng-ch-s-u-t-
-
+# TTH — GLOBAL INVESTMENT INDICATOR HIERARCHY (TTH-INVESTMENT-INTELLIGENCE v2.0)
 hãy lấy cấp chỉ số từ cá nhân đến cấp tập đoàn đa quốc gia
 TTH — GLOBAL INVESTMENT INDICATOR HIERARCHY
 Hệ thống phân cấp chỉ số đầu tư từ cá nhân đến tập đoàn đa quốc gia
